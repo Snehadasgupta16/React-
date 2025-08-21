@@ -1,0 +1,5 @@
+//YOU CAN IMPORT FROM COMPONENT AND EXPORT INDEX.JS ONLY FROM HERE(GOOD PRACTISE)
+
+import InputBox from "./InputBox";
+
+export {InputBox}
